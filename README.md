@@ -4,15 +4,6 @@ A small 1.8" TFT status display for an OctoPrint 3D printer. A **Seeed XIAO nRF5
 
 It shows print progress, time left, ETA, elapsed time, filament, and the **G-code thumbnail** of the current and the last job.
 
-![OctoDash mounted on the printer](docs/images/on-printer.jpg)
-
-<p align="center">
-  <img src="docs/images/display-printing.jpg" alt="Printing screen: percent, time left, ETA, file name, progress bar and elapsed time" width="45%">
-  &nbsp;
-  <img src="docs/images/wiring.jpg" alt="XIAO nRF52840 wired to the ST7735 display, powered over USB-C" width="42%">
-</p>
-<p align="center"><em>Left: the Printing screen. Right: the XIAO nRF52840 wired to the display, powered over USB-C from the Pi.</em></p>
-
 ## Screens
 
 | Screen | When | Shows |
@@ -58,7 +49,6 @@ src/main.cpp              standalone display test (colors / border / text / shap
 src/fonts.h               generated bitmap fonts for the large numbers
 tools/octoprint_bridge.py runs on the Pi: OctoPrint REST API -> USB serial
 tools/make_fonts.py       regenerates src/fonts.h
-docs/images/              photos used in this README
 ```
 
 ## 1. Flash the firmware
